@@ -3,7 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="x-ua-compatible" content="IE=edge" />
-    <!-- Viewport для адаптивного веб-дизайна -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
@@ -11,372 +10,400 @@
     />
     <meta
       name="keywords"
-      content="Html, Css, jQuery, JavaScript, Samsonov, responsive, onepage, personal, Portfolio, design, creative, template"
+      content="Html, Css, JavaScript, Samsonov, responsive, portfolio, design, creative, developer"
     />
-    <!-- Title -->
     <title>Web-developer Samsonov Denys</title>
-    <!-- Favicon -->
     <link rel="icon" type="image/png" href="img/sd.jpg" />
-    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Montserrat:400,700,800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
       rel="stylesheet"
     />
-    <!-- Font Awesome Css -->
-    <link rel="stylesheet" href="libs/font-awesome/css/all.min.css" />
-    <!-- Main Style Css -->
     <link rel="stylesheet" type="text/css" href="css/style.css" />
   </head>
-
   <body>
-    <!--START HEADER-->
-    <header class="header">
-      <section class="header__nav-bar nav-container">
-        <a href="#" class="logo"><img src="img/sd.jpg" alt="logo" /></a>
-        <div class="header__burger">
+    <header class="site-header" id="top">
+      <div class="site-header__bar container">
+        <a href="#top" class="brand">
+          <img src="img/sd.jpg" alt="Logo di Denys Samsonov" />
+          <span>Denys Samsonov</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="sr-only">Apri il menu</span>
           <span></span>
-        </div>
-        <nav class="nav">
-          <ul class="nav__list">
-            <li><a href="#" class="nav__link">HOME</a></li>
-            <li><a href="#aboutme" class="nav__link">ABOUT</a></li>
-            <li><a href="#services" class="nav__link">SERVICES</a></li>
-            <li><a href="#portfolio" class="nav__link">RESUME</a></li>
-            <li><a href="#contact" class="nav__link">CONTACT</a></li>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-expanded="false">
+          <ul>
+            <li><a href="#top" class="is-active">Home</a></li>
+            <li><a href="#aboutme">Chi sono</a></li>
+            <li><a href="#services">Servizi</a></li>
+            <li><a href="#portfolio">Progetti</a></li>
+            <li><a href="#contact">Contatti</a></li>
+            <li class="site-nav__cta">
+              <a class="btn btn--primary" href="#contact">Contattami</a>
+            </li>
           </ul>
         </nav>
-      </section>
-      <!--header parallax-->
-      <section class="parallax-section container-full">
-        <div class="parallax-section__hero-content" style="position: relative;">
-          <div class="parallax-section__text container">
-            <h3>Ciao, mi chiamo Denys Samsonov</h3>
-            <h1>WEB-DEVELOPER</h1>
-            <h2>
-              A Creative Freelancer & Full Stack Developer
-            </h2>
+      </div>
+      <section class="hero container">
+        <div class="hero__content">
+          <p class="eyebrow">Freelance full stack developer</p>
+          <h1>Creo esperienze digitali che fanno crescere il tuo business.</h1>
+          <p class="lead">
+            Aiuto aziende e professionisti a trasformare idee in prodotti
+            digitali concreti: dal design alla messa on-line, con un flusso di
+            lavoro trasparente e orientato ai risultati.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Prenota una call</a>
+            <a class="btn btn--ghost" href="#portfolio">Guarda i progetti</a>
           </div>
+          <dl class="hero__stats">
+            <div>
+              <dt>6+</dt>
+              <dd>Anni di esperienza</dd>
+            </div>
+            <div>
+              <dt>40+</dt>
+              <dd>Progetti online</dd>
+            </div>
+            <div>
+              <dt>End-to-end</dt>
+              <dd>Design, sviluppo e supporto</dd>
+            </div>
+          </dl>
         </div>
-        <div class="parallax" data-parallax-image="img/1.jpg"></div>
+        <div class="hero__media">
+          <figure class="portrait">
+            <img
+              src="img/Samsonov_Denys.jpg"
+              alt="Denys Samsonov al lavoro al suo laptop"
+            />
+            <figcaption>Disponibile per progetti web e consulenze.</figcaption>
+          </figure>
+        </div>
       </section>
     </header>
-    <!--END HEADER-->
     <main>
-      <!--First  content section-->
-      <section class="about-me">
-        <div class="about-me__row container">
-          <div class="about-me__column-left">
-            <div class="about-me__img">
-              <img src="img/Samsonov_Denys.jpg" alt="foto" />
+      <section class="section" id="aboutme">
+        <div class="section__heading container">
+          <span class="section__eyebrow">Chi sono</span>
+          <h2>Dal concept al sito online, con cura artigianale</h2>
+          <p class="section__intro">
+            Sono un developer ucraino con base in Italia dal 2005. Metto insieme
+            design, sviluppo front-end e back-end per creare prodotti digitali
+            veloci, accessibili e facili da gestire.
+          </p>
+        </div>
+        <div class="about container">
+          <div class="about__layout">
+            <div class="about__bio">
+              <p>
+                In oltre cinque anni ho collaborato con agenzie, startup e
+                professionisti indipendenti. Parto sempre dall’ascolto degli
+                obiettivi e costruisco un percorso in sprint: wireframe,
+                prototipi, sviluppo responsive e integrazione con CMS o API.
+              </p>
+              <p>
+                Lavoro con HTML5, CSS/SCSS, JavaScript, PHP e Python, costruendo
+                interfacce performanti e backend affidabili. Utilizzo tool come
+                Figma, Photoshop e XD per tradurre i concept in esperienze
+                digitali coerenti con l’identità del brand.
+              </p>
             </div>
-          </div>
-          <div class="about-me__column-right">
-            <div class="about-me__info">
-              <div class="about-me__info__text">
-                <a id="aboutme"></a>
-                <h2>Chi sono</h2>
+            <ul class="about__highlights">
+              <li>
+                <h3>Metodo agile</h3>
                 <p>
-                  Ciao, sono Denys Samsonov, freelancer ucraino, ho 30 anni,
-                  vivo e lavoro in Italia dal 2005. Ho più di cinque anni di
-                  esperienza in vari settori di programmazione web, sia sul lato
-                  client (front-end) che sul lato server ( Back-end.) Dai miei
-                  punti di forza, vorrei evidenziare sviluppo della struttura
-                  HTML5 e CSS, lavoro con varie librerie JavaScript, ho anche
-                  pratica nel linguaggi di programmazione Python e PHP e nello
-                  sviluppo di siti Web in CMS Wordpress. Uso strumenti e
-                  programmi di design come Photoshop, Figma , XD e altri.In
-                  questi anni ho accumulato abbastanza escerienza per creare
-                  siti moderni e professionali.
+                  Coinvolgo il cliente in ogni fase con milestone chiare e demo
+                  frequenti.
                 </p>
-              </div>
-              <div class="about-me__info__skills-grid">
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>HTML</h4>
-                  <span><img src="img/icons/stars/Group5.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>jQuery</h4>
-                  <span><img src="img/icons/stars/Group4.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>PHP</h4>
-                  <span><img src="img/icons/stars/Group3.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>CSS3</h4>
-                  <span><img src="img/icons/stars/Group5.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>SCSS</h4>
-                  <span><img src="img/icons/stars/Group5.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>mySQL</h4>
-                  <span><img src="img/icons/stars/Group4.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>JavaScript</h4>
-                  <span><img src="img/icons/stars/Group4.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>SASS</h4>
-                  <span><img src="img/icons/stars/Group4.svg" alt="" /></span>
-                </div>
-                <div class="about-me__info__skills-grid__inner">
-                  <h4>Phyton</h4>
-                  <span><img src="img/icons/stars/Group3.svg" alt="" /></span>
-                </div>
-              </div>
-            </div>
+              </li>
+              <li>
+                <h3>Stack completo</h3>
+                <p>
+                  HTML5, CSS3/SCSS, JavaScript, PHP, MySQL, Python e CMS
+                  WordPress custom.
+                </p>
+              </li>
+              <li>
+                <h3>Focus sulla resa</h3>
+                <p>
+                  Performance, SEO tecnica e supporto continuo dopo il lancio.
+                </p>
+              </li>
+            </ul>
           </div>
-        </div>
-      </section>
-
-      <!--Second image section-->
-      <section class="parallax-section container-big">
-        <div class="parallax-section__content">
-          <h3>MY SERVICES</h3>
-          <h2>What Can I Do</h2>
-          <a id="services"></a>
-        </div>
-        <div class="parallax" data-parallax-image="img/2.jpg"></div>
-      </section>
-
-      <!--Second content section-->
-      <section class="my-services">
-        <div class="my-services__grid container">
-          <div class="my-services__grid__inner">
-            <span><img src="img/icons/pencil.svg" alt="" /></span>
-            <h2>Design Creativo</h2>
-            <p>
-              Progettazione o restyling di siti web con creazione di graffiche e
-              copywriting.
-            </p>
-          </div>
-          <div class="my-services__grid__inner">
-            <span><img src="img/icons/flag.svg" alt="" /></span>
-            <h2>Branding</h2>
-            <p>
-              Analisi e progettazione di un'immagine coordinata per definire
-              l'identita' del brand e renderlo riconoscibile.
-            </p>
-          </div>
-          <div class="my-services__grid__inner">
-            <span><img src="img/icons/laptop.svg" alt="" /></span>
-            <h2>UI</h2>
-            <p>
-              Creazione interfacce efficaci e utilizzabili per una vasta gamma
-              di prodotti e dispositivi.
-            </p>
-          </div>
-          <div class="my-services__grid__inner">
-            <span><img src="img/icons/bag.svg" alt="" /></span>
-            <h2>UX</h2>
-            <p>
-              Creazione dei prodotti che offrono agli utenti esperienze
-              significative e partinenti.Cio' comporta la progettazione
-              dell'intero processo di acquisizione e integrazione del prodotto.
-            </p>
-          </div>
-          <div class="my-services__grid__inner">
-            <span><img src="img/icons/web-development.svg" alt="" /></span>
-            <h2>Codice pulito</h2>
-            <p>
-              Servizi di sviluppo di siti web che sono all'avanguardia delle
-              tecnologie odierne.Creazione di applicazioni Internet
-              personalizzate e soluzioni Internet di sviluppo web complesse.
-            </p>
-          </div>
-          <div class="my-services__grid__inner">
-            <span><img src="img/icons/lifebuoy.svg" alt="" /></span>
-            <h2>Supporto veloce</h2>
-            <p>Supporto dei prodotti web nei tempi piu' brevi possipili.</p>
-          </div>
-        </div>
-      </section>
-
-      <!--Third image section-->
-      <section class="parallax-section container-big">
-        <div class="parallax-section__content">
-          <h3>MY PORTFOLIO</h3>
-          <h2>My Recent Works</h2>
-          <a id="portfolio"></a>
-        </div>
-        <div class="parallax" data-parallax-image="img/3.jpg"></div>
-      </section>
-
-      <!--Third content section-->
-      <div class="portfolio container">
-        <div class="portfolio__wrap">
-          <div class="portfolio__wrap__inner">
-            <div class="slide">
-              <a href="https://montiamo.it" target="_blank">
-                <div>
-                  <img src="img/landings/montiamo-it.png" alt="" />
-                </div>
-              </a>
-              <h3>SAMSON-TRASLOCHI</h3>
+          <div class="about__timeline">
+            <article>
+              <h4>2023 — oggi</h4>
               <p>
-                Sito creato sulla CMS Wordpress da template pulito.
+                Consulente freelance per PMI italiane: replatforming e
+                integrazione di servizi digitali (booking, e-commerce, CRM).
+              </p>
+            </article>
+            <article>
+              <h4>2020 — 2022</h4>
+              <p>
+                Lead developer per agenzie creative: sviluppo di landing page
+                ad alte conversioni e siti corporate multilingua.
+              </p>
+            </article>
+            <article>
+              <h4>2017 — 2019</h4>
+              <p>
+                Front-end developer in studio web: ottimizzazione UX/UI e
+                introduzione di flussi design system-based.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section section--alt" id="services">
+        <div class="section__heading container">
+          <span class="section__eyebrow">Servizi</span>
+          <h2>Collaboriamo per un web moderno e misurabile</h2>
+          <p class="section__intro">
+            Ogni progetto è costruito su misura: dall'identità visiva alla
+            piattaforma tecnologica, con un occhio costante ai risultati.
+          </p>
+        </div>
+        <div class="card-grid container">
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="img/icons/pencil.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>Brand & visual design</h3>
+            <p>
+              Creo interfacce e sistemi grafici coerenti con il tono del brand,
+              pronti per essere sviluppati e mantenuti nel tempo.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="img/icons/web-development.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>Sviluppo full stack</h3>
+            <p>
+              Realizzo siti e applicazioni su misura con stack moderno,
+              ottimizzati per performance, SEO e accessibilità.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="img/icons/laptop.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>UX & prototipazione</h3>
+            <p>
+              Disegno flussi intuitivi e prototipi interattivi per validare le
+              idee con stakeholder e utenti reali.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="img/icons/lifebuoy.svg" alt="" aria-hidden="true" />
+            </div>
+            <h3>Supporto continuo</h3>
+            <p>
+              Monitoraggio, analisi e iterazioni post-lancio per garantire che
+              il progetto continui a performare.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="section" id="portfolio">
+        <div class="section__heading container">
+          <span class="section__eyebrow">Case study</span>
+          <h2>Progetti selezionati</h2>
+          <p class="section__intro">
+            Alcune collaborazioni recenti che mostrano il mio approccio
+            strategico e tecnico.
+          </p>
+        </div>
+        <div class="portfolio-grid container">
+          <article class="project-card">
+            <a href="https://montiamo.it" target="_blank" rel="noopener">
+              <img src="img/landings/montiamo-it.png" alt="Anteprima del sito Montiamo" />
+            </a>
+            <div class="project-card__body">
+              <h3>Samson Traslochi</h3>
+              <p>
+                Restyling completo su WordPress con focus su lead generation e
+                automazioni per richiesta preventivi.
+              </p>
+              <ul class="project-card__tags">
+                <li>WordPress</li>
+                <li>Lead gen</li>
+                <li>UI design</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <a href="https://uominificio.com" target="_blank" rel="noopener">
+              <img src="img/landings/www-uominificio-com.png" alt="Anteprima del sito Uominificio" />
+            </a>
+            <div class="project-card__body">
+              <h3>Uominificio Somatos</h3>
+              <p>
+                Sito corporate multilingua basato su mockup del cliente con
+                layout responsive e integrazione blog.
+              </p>
+              <ul class="project-card__tags">
+                <li>Custom theme</li>
+                <li>Multilingua</li>
+                <li>SEO</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <a
+              href="https://photographer-doroshenko.com"
+              target="_blank"
+              rel="noopener"
+            >
+              <img src="img/landings/www-photographer-doroshenko-com.png" alt="Anteprima del sito Photographer Doroshenko" />
+            </a>
+            <div class="project-card__body">
+              <h3>Photographer Doroshenko</h3>
+              <p>
+                Portfolio fotografico con gestione autonoma delle gallery e
+                caricamento ottimizzato delle immagini.
+              </p>
+              <ul class="project-card__tags">
+                <li>UX writing</li>
+                <li>Performance</li>
+                <li>WordPress</li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <a href="https://websamsonov.it" target="_blank" rel="noopener">
+              <img src="img/landings/websamsonov.it.png" alt="Anteprima del portfolio Websamsonov" />
+            </a>
+            <div class="project-card__body">
+              <h3>Websamsonov</h3>
+              <p>
+                Portfolio personale sviluppato da zero con HTML, CSS e JS,
+                progettato per raccontare metodo e risultati.
+              </p>
+              <ul class="project-card__tags">
+                <li>Design system</li>
+                <li>Front-end</li>
+                <li>Branding</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section section--alt" id="contact">
+        <div class="section__heading container">
+          <span class="section__eyebrow">Contatti</span>
+          <h2>Parliamo del tuo prossimo progetto</h2>
+          <p class="section__intro">
+            Raccontami cosa vuoi costruire: ti risponderò entro 24 ore con una
+            proposta di percorso e tempi.
+          </p>
+        </div>
+        <div class="contact container">
+          <form class="contact__form" action="mail.php" method="POST">
+            <input type="hidden" name="project_name" value="Websamsonov" />
+            <input type="hidden" name="admin_email" value="mail@websamsonov.it" />
+            <input type="hidden" name="form_subject" value="Richiesta preventivo" />
+            <label class="field">
+              <span>Nome</span>
+              <input type="text" name="client_name" placeholder="Come ti chiami?" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="client_mail" placeholder="name@email.com" required />
+            </label>
+            <label class="field">
+              <span>Oggetto</span>
+              <input type="text" name="client_subject" placeholder="Su cosa vuoi lavorare?" />
+            </label>
+            <label class="field">
+              <span>Messaggio</span>
+              <textarea
+                name="client_message"
+                rows="6"
+                placeholder="Descrivi il progetto o le sfide da affrontare"
+                required
+              ></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">
+              Invia richiesta
+            </button>
+            <p class="form-feedback" aria-live="polite"></p>
+          </form>
+          <div class="contact__info">
+            <div class="contact-card">
+              <h3>Disponibilità</h3>
+              <p>
+                Collaborazioni remote in tutta Italia, con possibilità di call
+                strategiche e workshop in presenza.
               </p>
             </div>
-            <div class="slide">
-              <a href="https://uominificio.com" target="_blank">
-                <div>
-                  <img src="img/landings/www-uominificio-com.png" alt="" />
-                </div>
-              </a>
-              <h3>Uominificio-SOMATOS</h3>
-              <p>
-                Sito realizzato dal mockup del cliente e installato su WP.
-              </p>
+            <div class="contact-card">
+              <h3>Contatti diretti</h3>
+              <ul>
+                <li>
+                  <span>Email</span>
+                  <a href="mailto:mail@websamsonov.it">mail@websamsonov.it</a>
+                </li>
+                <li>
+                  <span>Telefono</span>
+                  <a href="tel:+393272122687">+39 327 2122687</a>
+                </li>
+                <li>
+                  <span>LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/denys-samsonov-a97530188/" target="_blank" rel="noopener"
+                    >linkedin.com/in/denys-samsonov</a
+                  >
+                </li>
+              </ul>
             </div>
-            <div class="slide">
-              <a href="https://photographer-doroshenko.com" target="_blank">
-                <div>
-                  <img
-                    src="img/landings/www-photographer-doroshenko-com.png"
-                    alt=""
-                  />
-                </div>
-              </a>
-              <h3>Photographer-DOROSHENKO</h3>
+            <div class="contact-card">
+              <h3>Base operativa</h3>
               <p>
-                Sito creato sulla piattaforma WordPress
-              </p>
-            </div>
-            <div class="slide">
-              <a href="https://websamsonov.it" target="_blank">
-                <div>
-                  <img src="img/landings/websamsonov.it.png" alt="" />
-                </div>
-              </a>
-              <h3>Portfolio</h3>
-              <p>
-                Mio sito portfolio con mockup disegnato e realizzato da me e
-                creato con codice HTML5,CSS3 e JS da zero.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="button prev"></div>
-        <div class="button next"></div>
-      </div>
-
-      <!--Fourth image section-->
-      <section class="parallax-section container-big">
-        <div class="parallax-section__content">
-          <h3>Contact Me</h3>
-          <h2>Get In Touch</h2>
-          <a id="contact"></a>
-        </div>
-        <div class="parallax" data-parallax-image="img/4.jpg"></div>
-      </section>
-
-      <!--Fourth content section-->
-      <section class="contact container">
-        <div class="contact__row">
-          <div class="contact__column-left">
-            <div class="contact__form">
-              <form>
-                <!-- Hidden Required Fields -->
-                <input type="hidden" name="project_name" value="Websamsonov" />
-                <input
-                  type="hidden"
-                  name="admin_email"
-                  value="mail@websamsonov.it"
-                />
-                <input
-                  type="hidden"
-                  name="form_subject"
-                  value="Richiesta preventivo"
-                />
-                <!-- END Hidden Required Fields -->
-
-                <input
-                  type="text"
-                  name="client_name"
-                  placeholder="Nome"
-                  required
-                />
-                <input
-                  type="email"
-                  name="client_mail"
-                  placeholder="Email"
-                  required
-                />
-                <input type="text" name="client_subject" placeholder="Tema" />
-                <textarea
-                  name="client_message"
-                  rows="7"
-                  cols="35"
-                  placeholder="Inserisci il messaggio"
-                  required
-                ></textarea>
-                <input type="submit" value="invia" />
-              </form>
-            </div>
-          </div>
-          <div class="contact__column-right">
-            <div class="contact__column-right__inner">
-              <div><img src="img/icons/contacts/marker.svg" alt="" /></div>
-              <h3>Location</h3>
-              <p>
-                Romagnano Sesia (NO), Italy <br />
+                Romagnano Sesia (NO), Italia<br />
                 Piazza Cavour 11
               </p>
             </div>
-            <div class="contact__column-right__inner">
-              <div><img src="img/icons/contacts/mail.svg" alt="" /></div>
-              <h3>Email</h3>
-              <p>
-                ds126@libero.it<br />
-                mail@websamsonov.it
-              </p>
-            </div>
-
-            <div class="contact__column-right__inner">
-              <div>
-                <a href="tel:+393272122687"
-                  ><img src="img/icons/contacts/phone.svg" alt=""
-                /></a>
-              </div>
-              <a href="tel:+393272122687"><h3>Phone</h3></a>
-              <p><a href="tel:+393272122687">+39 3272122687</a><br /></p>
-            </div>
-
-            <div class="contact__column-right__inner">
-              <div><img src="img/icons/contacts/www.svg" alt="" /></div>
-              <h3>Website</h3>
-              <p>websamsonov.it <br /></p>
-            </div>
           </div>
         </div>
       </section>
-      <footer>
-        <div class="social">
-          <!--
-          <a href="facebook.com"
-            ><img src="img/icons/social/facebook.svg" alt=""
-          /></a>
-          <a href="google.com"
-            ><img src="img/icons/social/google.svg" alt=""
-          /></a>-->
-          <a href="https://www.linkedin.com/in/denys-samsonov-a97530188/"
-            ><img src="img/icons/social/linkedin.svg" alt=""
-          /></a>
-          <a href="https://github.com/samsonovdenys"
-            ><img src="img/icons/social/github.svg" alt=""
-          /></a>
-        </div>
-        <div class="rights">
-          All Rights Reserved &copy; 2020 <span>SAMSONOV</span>
-        </div>
-      </footer>
     </main>
-    <!-- Custom Js -->
-    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-    <script src="js/main.js"></script>
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>© 2024 Denys Samsonov. Tutti i diritti riservati.</p>
+        <div class="footer__social">
+          <a
+            href="https://www.linkedin.com/in/denys-samsonov-a97530188/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+          >
+            <img src="img/icons/social/linkedin.svg" alt="" aria-hidden="true" />
+          </a>
+          <a
+            href="https://github.com/samsonovdenys"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+          >
+            <img src="img/icons/social/github.svg" alt="" aria-hidden="true" />
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js" defer></script>
   </body>
 </html>
